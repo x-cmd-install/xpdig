@@ -31,7 +31,7 @@ Total: **5,020** lines of code across **39** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.26.0` (2026-10-04)
+- **Latest**: `v1.27.0` (2026-11-23)
 - **Last commit**: 2026-11-10
 - **Assets in release**: 6
 
@@ -41,29 +41,29 @@ Total: **5,020** lines of code across **39** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 34 · **Open PRs**: 5 · **Closed issues**: 4 · **Open issues**: 1 · **Commits**: 233
+- **Releases**: 43 · **Merged PRs**: 34 · **Open PRs**: 5 · **Closed issues**: 4 · **Open issues**: 1 · **Commits**: 233
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-24 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-09-24 | 1 | 1 | 0 | 1 | 1 | 4 |
-| 90d | 2026-08-25 | 1 | 1 | 0 | 1 | 1 | 4 |
-| last180d | 2026-05-27 | 2 | 2 | 0 | 2 | 1 | 5 |
-| 360d | 2025-11-28 | 6 | 6 | 5 | 2 | 1 | 23 |
-| last720d | 2024-12-03 | 42 | 34 | 5 | 4 | 1 | 233 |
+| 30d | 2026-10-25 | 1 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-09-25 | 2 | 1 | 0 | 1 | 1 | 4 |
+| 90d | 2026-08-26 | 2 | 1 | 0 | 1 | 1 | 4 |
+| last180d | 2026-05-28 | 3 | 2 | 0 | 1 | 1 | 5 |
+| 360d | 2025-11-29 | 7 | 6 | 5 | 2 | 1 | 23 |
+| last720d | 2024-12-04 | 43 | 34 | 5 | 4 | 1 | 233 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [xpdig_1.26.0_checksums.txt](https://github.com/brunoluiz/xpdig/releases/download/v1.26.0/xpdig_1.26.0_checksums.txt) | 456 B | `other` |
-| [xpdig_Darwin_arm64.tar.gz](https://github.com/brunoluiz/xpdig/releases/download/v1.26.0/xpdig_Darwin_arm64.tar.gz) | 9.8 MiB | `native/darwin/arm64` |
-| [xpdig_Linux_arm64.tar.gz](https://github.com/brunoluiz/xpdig/releases/download/v1.26.0/xpdig_Linux_arm64.tar.gz) | 9.4 MiB | `native/linux/arm64` |
-| [xpdig_Linux_x86_64.tar.gz](https://github.com/brunoluiz/xpdig/releases/download/v1.26.0/xpdig_Linux_x86_64.tar.gz) | 10.7 MiB | `native/linux/x64` |
-| [xpdig_Windows_arm64.zip](https://github.com/brunoluiz/xpdig/releases/download/v1.26.0/xpdig_Windows_arm64.zip) | 9.5 MiB | `native/win/arm64` |
-| [xpdig_Windows_x86_64.zip](https://github.com/brunoluiz/xpdig/releases/download/v1.26.0/xpdig_Windows_x86_64.zip) | 11.0 MiB | `native/win/x64` |
+| [xpdig_1.27.0_checksums.txt](https://github.com/brunoluiz/xpdig/releases/download/v1.27.0/xpdig_1.27.0_checksums.txt) | 456 B | `other` |
+| [xpdig_Darwin_arm64.tar.gz](https://github.com/brunoluiz/xpdig/releases/download/v1.27.0/xpdig_Darwin_arm64.tar.gz) | 9.8 MiB | `native/darwin/arm64` |
+| [xpdig_Linux_arm64.tar.gz](https://github.com/brunoluiz/xpdig/releases/download/v1.27.0/xpdig_Linux_arm64.tar.gz) | 9.4 MiB | `native/linux/arm64` |
+| [xpdig_Linux_x86_64.tar.gz](https://github.com/brunoluiz/xpdig/releases/download/v1.27.0/xpdig_Linux_x86_64.tar.gz) | 10.7 MiB | `native/linux/x64` |
+| [xpdig_Windows_arm64.zip](https://github.com/brunoluiz/xpdig/releases/download/v1.27.0/xpdig_Windows_arm64.zip) | 9.5 MiB | `native/win/arm64` |
+| [xpdig_Windows_x86_64.zip](https://github.com/brunoluiz/xpdig/releases/download/v1.27.0/xpdig_Windows_x86_64.zip) | 11.0 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for xpdig lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261123.yml` · 2026-11-23T10:12:20Z._
+_Snapshot: `data/card/261124.yml` · 2026-11-24T11:13:11Z._
