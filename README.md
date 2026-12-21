@@ -47,12 +47,12 @@ Total: **5,020** lines of code across **39** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 1 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-21 | 2 | 1 | 0 | 1 | 1 | 4 |
-| last180d | 2026-06-23 | 2 | 1 | 0 | 1 | 1 | 4 |
-| 360d | 2025-12-25 | 7 | 5 | 5 | 2 | 1 | 23 |
-| last720d | 2024-12-30 | 43 | 29 | 5 | 4 | 1 | 174 |
+| 30d | 2026-11-21 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 1 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-22 | 2 | 1 | 0 | 1 | 1 | 4 |
+| last180d | 2026-06-24 | 2 | 1 | 0 | 1 | 1 | 4 |
+| 360d | 2025-12-26 | 7 | 5 | 5 | 2 | 1 | 23 |
+| last720d | 2024-12-31 | 42 | 29 | 5 | 4 | 1 | 159 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for xpdig lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:03:47Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:35:38Z._
